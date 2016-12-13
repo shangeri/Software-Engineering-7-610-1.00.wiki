@@ -1,4 +1,4 @@
-**Time Schedule: **<br>
+**Time Schedule:** <br>
 **==> Sunday, 18.12.2016: Draft 2.0**<br>
 **==> Monday, 19.12.2016 @ 12:30: Team Meeting to finalise presentation**<br>
 **==> Tuesday, 20.12.2016 @ 09:45: Presentation**<br>
