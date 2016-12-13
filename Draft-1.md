@@ -1,8 +1,8 @@
-**Time Schedule: **
-**==> Sunday, 18.12.2016: Draft 2.0**
-**==> Monday, 19.12.2016 @ 12:30: Team Meeting to finalise presentation**
-**==> Tuesday, 20.12.2016 @ 09:45: Presentation**
-**==> Following presentation: Define next milestones**
+**Time Schedule: **</br>
+**==> Sunday, 18.12.2016: Draft 2.0**</br>
+**==> Monday, 19.12.2016 @ 12:30: Team Meeting to finalise presentation**</br>
+**==> Tuesday, 20.12.2016 @ 09:45: Presentation**</br>
+**==> Following presentation: Define next milestones**</br>
 
 Assumptions:
 - We believe that with the amount of the hashtag #tsla, we can predict the development of the share price.
